@@ -1,3 +1,5 @@
+export const githubUrl = "https://github.com/vickraymond";
+
 export const navigationLinks = [
   { label: "Services", href: "#services" },
   { label: "Projects", href: "#work" },
@@ -38,38 +40,24 @@ export const projects = [
   {
     number: "01",
     category: "PRODUCT",
-    type: "Web application",
-    name: "Vick Calculator",
+    type: "Scientific web application",
+    name: "Vick Advance Maths Calculator",
     description:
-      "A practical calculator interface built with a focus on clarity and usability.",
+      "An advanced mathematics calculator with equation solvers, matrix operations, and statistical tools.",
     href: "https://vick-calculator.netlify.app/",
     visual: "calculator",
     symbol: "÷",
     accent: "+",
-  },
-  {
-    number: "02",
-    category: "WEB",
-    type: "Frontend development",
-    name: "Web experiences",
-    description:
-      "Responsive interfaces designed to help businesses present their services online.",
-    href: "mailto:hello@vickcodesphere.dev",
-    visual: "web",
-    symbol: "{",
-    accent: "}",
   },
 ];
 
 export const socialLinks = [
   {
     label: "GitHub",
-    href: "https://github.com/vickraymond",
+    href: githubUrl,
   },
   {
     label: "Vick Calculator",
     href: "https://vick-calculator.netlify.app/",
   },
 ];
-
-export const contactEmail = "hello@vickcodesphere.dev";

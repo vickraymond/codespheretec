@@ -1,4 +1,4 @@
-import { projects } from "@/data/portfolio";
+import { githubUrl, projects } from "@/data/portfolio";
 
 export default function ProjectsSection() {
   return (
@@ -16,6 +16,9 @@ export default function ProjectsSection() {
 
           <p className="section-heading__note">
             A growing collection of experiments and digital products.
+            <a className="project-more-link" href={githubUrl} target="_blank" rel="noopener noreferrer">
+              Explore GitHub <span aria-hidden="true">↗</span>
+            </a>
           </p>
         </div>
 
@@ -26,9 +29,9 @@ export default function ProjectsSection() {
               href={project.href}
               key={project.number}
               target={project.href.startsWith("http") ? "_blank" : undefined}
-              rel={project.href.startsWith("http") ? "noreferrer" : undefined}
+              rel={project.href.startsWith("http") ? "noopener noreferrer" : undefined}
             >
-              <div className={`project-visual project-visual--${project.visual}`}>
+              <div className={`project-visual project-visual--${project.visual}`} aria-hidden="true">
                 <span className="project-visual__category">
                   {project.number} / {project.category}
                 </span>

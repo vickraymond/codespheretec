@@ -1,4 +1,4 @@
-import { contactEmail } from "@/data/portfolio";
+import { githubUrl } from "@/data/portfolio";
 
 export default function ContactSection() {
   return (
@@ -13,11 +13,11 @@ export default function ContactSection() {
 
       <p className="contact-section__copy">
         Have an idea, a business website to improve, or a project to discuss?
-        I&apos;d like to hear about it.
+        Connect with me on GitHub and let&apos;s talk.
       </p>
 
-      <a className="button button--primary" href={`mailto:${contactEmail}`}>
-        Start a conversation <span aria-hidden="true">↗</span>
+      <a className="button button--primary" href={githubUrl} target="_blank" rel="noopener noreferrer">
+        Connect on GitHub <span aria-hidden="true">↗</span>
       </a>
     </section>
   );
