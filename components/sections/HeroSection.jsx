@@ -14,9 +14,12 @@ export default function HeroSection() {
         </h1>
 
         <p className="hero__intro">
-          I&apos;m Miracle — a medical practitioner who diversified into tech.
-          I&apos;m also a lifelong learner, sharing what I&apos;m building,
-          what I&apos;m learning, and the things that matter to me beyond the screen.
+          I&apos;m Miracle, a medical practitioner who has transitioned into
+          technology, with a focus on software development and digital
+          problem-solving. I bring a healthcare perspective and an analytical
+          approach to learning, creating, and building practical digital
+          solutions. This website brings together my professional background,
+          selected projects, and ongoing development across healthcare and tech.
         </p>
 
         <div className="hero__actions">
