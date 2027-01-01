@@ -1,8 +1,8 @@
 export const githubUrl = "https://github.com/vickraymond";
 
 export const navigationLinks = [
-  { label: "Services", href: "#services" },
-  { label: "Projects", href: "#work" },
+  { label: "About me", href: "#about" },
+  { label: "Things I&apos;ve built", href: "#work" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -18,28 +18,28 @@ export const technologies = [
 export const services = [
   {
     number: "01",
-    title: "Frontend development",
+    title: "Healthcare",
     description:
-      "Responsive websites and interfaces built with modern web technologies.",
+      "My nursing background has shaped how I think about people, responsibility, and practical problem-solving.",
   },
   {
     number: "02",
-    title: "React & Next.js",
+    title: "Technology",
     description:
-      "Component-driven experiences with clean structure and maintainable code.",
+      "I enjoy building for the web, exploring new tools, and turning ideas into useful digital experiences.",
   },
   {
     number: "03",
-    title: "Website improvements",
+    title: "Personal growth",
     description:
-      "Refining existing pages for usability, consistency, and mobile responsiveness.",
+      "I believe in staying curious, learning from experience, and making steady progress one step at a time.",
   },
 ];
 
 export const projects = [
   {
     number: "01",
-    category: "PRODUCT",
+    category: "SIDE PROJECT",
     type: "Scientific web application",
     name: "Vick Advance Maths Calculator",
     description:
