@@ -2,7 +2,7 @@ export const githubUrl = "https://github.com/vickraymond";
 
 export const navigationLinks = [
   { label: "About me", href: "#about" },
-  { label: "Things I&apos;ve built", href: "#work" },
+  { label: "Things I've built", href: "#work" },
   { label: "Contact", href: "#contact" },
 ];
 
