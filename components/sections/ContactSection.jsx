@@ -3,17 +3,17 @@ export default function ContactSection() {
 
   return (
     <section className="container contact-section" id="contact">
-      <p className="eyebrow">HAVE A PROJECT IN MIND?</p>
+      <p className="eyebrow">LET&apos;S CONNECT</p>
 
       <h2>
-        Let&apos;s build something
+        Have a thought?
         <br />
-        <em>meaningful.</em>
+        <em>Say hello.</em>
       </h2>
 
       <p className="contact-section__copy">
-        Have an idea, a business website to improve, or a project to discuss?
-        Send me an email and let&apos;s talk.
+        Whether you want to talk about technology, share an idea, collaborate,
+        or simply connect, I&apos;d be glad to hear from you.
       </p>
 
       <a className="button button--primary" href={`mailto:${email}`}>
