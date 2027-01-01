@@ -2,20 +2,20 @@ import { services } from "@/data/portfolio";
 
 export default function ServicesSection() {
   return (
-    <section className="container section" id="services">
+    <section className="container section" id="about">
       <div className="section-heading">
         <div>
-          <p className="eyebrow">WHAT I DO</p>
+          <p className="eyebrow">A LITTLE ABOUT ME</p>
           <h2>
-            Thoughtful development.
+            Different interests.
             <br />
-            <em>Practical results.</em>
+            <em>One journey.</em>
           </h2>
         </div>
 
         <p className="section-heading__note">
-          I help turn ideas into polished web experiences that look good and
-          feel intuitive on every screen.
+          I enjoy learning, solving problems, meeting people, and finding
+          meaningful ways to grow in the things I care about.
         </p>
       </div>
 
