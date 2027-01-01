@@ -1,9 +1,9 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Vick_codeSphere | Frontend Developer",
+  title: "Miracle | Personal Website",
   description:
-    "Vick_codeSphere builds clean, responsive web experiences with React and Next.js.",
+    "The personal website of Miracle — sharing his journey across healthcare, technology, learning, and life.",
 };
 
 export default function RootLayout({ children }) {
