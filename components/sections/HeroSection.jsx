@@ -4,32 +4,33 @@ export default function HeroSection() {
       <div className="hero__content">
         <p className="eyebrow">
           <span className="status-dot" />
-          AVAILABLE FOR SELECT PROJECTS
+          WELCOME TO MY CORNER OF THE INTERNET
         </p>
 
         <h1>
-          Building digital
+          A little about
           <br />
-          <em>experiences</em> that work.
+          <em>me.</em>
         </h1>
 
         <p className="hero__intro">
-          I&apos;m Miracle, a frontend developer focused on creating clean,
-          responsive, and user-friendly websites with React and Next.js.
+          I&apos;m Miracle — a nurse, developer, and lifelong learner.
+          This is where I share what I&apos;m building, what I&apos;m learning,
+          and the things that matter to me beyond the screen.
         </p>
 
         <div className="hero__actions">
-          <a className="button button--primary" href="#work">
-            Explore my work <span aria-hidden="true">↗</span>
+          <a className="button button--primary" href="#about">
+            Get to know me <span aria-hidden="true">↗</span>
           </a>
           <a className="text-link" href="#contact">
-            Get in touch <span aria-hidden="true">→</span>
+            Say hello <span aria-hidden="true">→</span>
           </a>
         </div>
 
         <div className="hero__meta">
           <span>BASED IN NIGERIA</span>
-          <span>WORKING WORLDWIDE</span>
+          <span>ALWAYS LEARNING</span>
         </div>
       </div>
 
@@ -45,21 +46,21 @@ export default function HeroSection() {
           </div>
 
           <div className="code-card__lines">
-            <p><span className="line-number">01</span> <span className="code-keyword">const</span> developer = {"{"}</p>
-            <p><span className="line-number">02</span> &nbsp; name: <span className="code-string">&quot;Miracle&quot;</span>,</p>
-            <p><span className="line-number">03</span> &nbsp; focus: <span className="code-string">&quot;Frontend&quot;</span>,</p>
-            <p><span className="line-number">04</span> &nbsp; stack: [</p>
-            <p><span className="line-number">05</span> &nbsp;&nbsp; <span className="code-string">&quot;React&quot;</span>, <span className="code-string">&quot;Next.js&quot;</span></p>
-            <p><span className="line-number">06</span> &nbsp; ]</p>
+            <p><span className="line-number">01</span> <span className="code-keyword">const</span> miracle = {"{"}</p>
+            <p><span className="line-number">02</span> &nbsp; roles: [</p>
+            <p><span className="line-number">03</span> &nbsp;&nbsp; <span className="code-string">&quot;Nurse&quot;</span>,</p>
+            <p><span className="line-number">04</span> &nbsp;&nbsp; <span className="code-string">&quot;Developer&quot;</span></p>
+            <p><span className="line-number">05</span> &nbsp; ],</p>
+            <p><span className="line-number">06</span> &nbsp; mindset: <span className="code-string">&quot;Keep learning&quot;</span></p>
             <p><span className="line-number">07</span> {"}"};</p>
           </div>
 
           <div className="code-card__caption">
-            TURNING IDEAS INTO INTERFACES <span aria-hidden="true">▍</span>
+            MORE THAN ONE STORY <span aria-hidden="true">▍</span>
           </div>
         </div>
 
-        <p className="hero-art__label">DESIGN MINDED. CODE DRIVEN.</p>
+        <p className="hero-art__label">PEOPLE. IDEAS. PROGRESS.</p>
       </div>
     </section>
   );
