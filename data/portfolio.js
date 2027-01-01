@@ -18,15 +18,15 @@ export const technologies = [
 export const services = [
   {
     number: "01",
-    title: "Adva Medical",
+    title: "Medical practice",
     description:
-      "My connection with Adva Medical is part of my professional journey and the work I care about.",
+      "My background as a medical practitioner has shaped how I understand people, responsibility, and practical problem-solving.",
   },
   {
     number: "02",
     title: "Technology",
     description:
-      "I enjoy building for the web, exploring new tools, and turning ideas into useful digital experiences.",
+      "I diversified into tech because I enjoy building for the web, exploring new tools, and turning ideas into useful digital experiences.",
   },
   {
     number: "03",
