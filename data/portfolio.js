@@ -2,6 +2,7 @@ export const githubUrl = "https://github.com/vickraymond";
 
 export const navigationLinks = [
   { label: "About me", href: "#about" },
+  { label: "Services", href: "#services" },
   { label: "Things I've built", href: "#work" },
   { label: "Contact", href: "#contact" },
 ];
@@ -13,6 +14,10 @@ export const technologies = [
   "React",
   "Next.js",
   "Tailwind CSS",
+  "Node.js",
+  "Express.js",
+  "REST APIs",
+  "Backend fundamentals",
 ];
 
 export const services = [
