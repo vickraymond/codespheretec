@@ -6,18 +6,19 @@ export default function ProjectsSection() {
       <div className="container section">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">SELECTED WORK</p>
+            <p className="eyebrow">THINGS I&apos;VE BUILT</p>
             <h2>
-              Projects with a
+              Ideas, experiments
               <br />
-              <em>purpose.</em>
+              <em>& side projects.</em>
             </h2>
           </div>
 
           <p className="section-heading__note">
-            A growing collection of experiments and digital products.
+            A few things I&apos;ve made while exploring technology and
+            bringing ideas to life.
             <a className="project-more-link" href={githubUrl} target="_blank" rel="noopener noreferrer">
-              Explore GitHub <span aria-hidden="true">↗</span>
+              My GitHub <span aria-hidden="true">↗</span>
             </a>
           </p>
         </div>
