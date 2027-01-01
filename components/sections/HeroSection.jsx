@@ -33,7 +33,7 @@ export default function HeroSection() {
         </div>
       </div>
 
-      <div className="hero-art" aria-label="Decorative code illustration">
+      <div className="hero-art" aria-hidden="true">
         <div className="hero-art__orb hero-art__orb--mint" />
         <div className="hero-art__orb hero-art__orb--lavender" />
 
