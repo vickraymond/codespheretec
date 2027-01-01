@@ -14,9 +14,9 @@ export default function HeroSection() {
         </h1>
 
         <p className="hero__intro">
-          I&apos;m Miracle — connected with Adva Medical, a developer, and lifelong learner.
-          This is where I share what I&apos;m building, what I&apos;m learning,
-          and the things that matter to me beyond the screen.
+          I&apos;m Miracle — a medical practitioner who diversified into tech.
+          I&apos;m also a lifelong learner, sharing what I&apos;m building,
+          what I&apos;m learning, and the things that matter to me beyond the screen.
         </p>
 
         <div className="hero__actions">
@@ -47,9 +47,9 @@ export default function HeroSection() {
 
           <div className="code-card__lines">
             <p><span className="line-number">01</span> <span className="code-keyword">const</span> miracle = {"{"}</p>
-            <p><span className="line-number">02</span> &nbsp; interests: [</p>
-            <p><span className="line-number">03</span> &nbsp;&nbsp; <span className="code-string">&quot;Adva Medical&quot;</span>,</p>
-            <p><span className="line-number">04</span> &nbsp;&nbsp; <span className="code-string">&quot;Developer&quot;</span></p>
+            <p><span className="line-number">02</span> &nbsp; background: [</p>
+            <p><span className="line-number">03</span> &nbsp;&nbsp; <span className="code-string">&quot;Medical Practice&quot;</span>,</p>
+            <p><span className="line-number">04</span> &nbsp;&nbsp; <span className="code-string">&quot;Technology&quot;</span></p>
             <p><span className="line-number">05</span> &nbsp; ],</p>
             <p><span className="line-number">06</span> &nbsp; mindset: <span className="code-string">&quot;Keep learning&quot;</span></p>
             <p><span className="line-number">07</span> {"}"};</p>
